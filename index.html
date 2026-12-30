@@ -35,12 +35,12 @@
 
     .job { display: grid; grid-template-columns: 200px 1fr; gap: 24px; margin-bottom: 40px; }
     .job:last-child { margin-bottom: 0; }
-    .job-meta { font-size: 12px; color: #888; font-family: 'IBM Plex Mono', monospace; line-height: 1.8; }
+    .job-meta { font-size: 12px; color: #666; font-family: 'IBM Plex Mono', monospace; line-height: 1.8; }
     .job-title { font-size: 16px; font-weight: 600; margin-bottom: 4px; }
     .job-company { font-size: 14px; color: #555; margin-bottom: 12px; }
     .job-desc { font-size: 14px; color: #555; line-height: 1.7; }
 
-    .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 0; }
+    .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0; }
     .skill-group { border: 1px solid #000; padding: 20px; margin: -1px 0 0 -1px; }
     .skill-group-name { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; font-family: 'IBM Plex Mono', monospace; margin-bottom: 12px; color: #888; }
     .skill-tags { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -64,10 +64,14 @@
     .footer-links a:hover { color: #000; }
 
     @media (max-width: 600px) {
+      .site { padding: 0 20px; }
+      .nav-links { gap: 12px; }
       .hero-title { font-size: 36px; }
+      .hero-links { gap: 8px; }
+      .btn { padding: 10px; }
       .job, .edu-row { grid-template-columns: 1fr; }
-      .job-meta, .edu-meta { color: #aaa; }
       .langs { gap: 24px; }
+      .footer-links { flex-wrap: wrap; gap: 12px; }
     }
   </style>
 </head>
